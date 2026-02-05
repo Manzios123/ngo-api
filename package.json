@@ -1,0 +1,26 @@
+{
+	"name": "ngo-api",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.12.4",
+		"@types/bcryptjs": "^2.4.6",
+		"@types/jsonwebtoken": "^9.0.6",
+		"typescript": "^5.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.62.0"
+	},
+	"dependencies": {
+		"bcryptjs": "^2.4.3",
+		"hono": "^4.11.7",
+		"jose": "^6.1.3",
+		"zod": "^4.3.6"
+	}
+}
